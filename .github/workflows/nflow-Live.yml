@@ -5,7 +5,7 @@ on:
     paths:
       - 'NFLOW_HEALTH_CHECK_LIVE.postman_collection.json'
       - 'NFLOW_LIVE.postman_environment.json'
-      - '.github/workflows/nflow-tests.yml'
+      - '.github/workflows/nflow-Live.yml'
 
   workflow_dispatch:
 
