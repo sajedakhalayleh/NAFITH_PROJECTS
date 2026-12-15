@@ -2358,65 +2358,35 @@
         }
       ],
       "request": {
-        "auth": {
-          "type": "bearer",
-          "bearer": [
-            {
-              "key": "token",
-              "value": "{{Admin_Token}}",
-              "type": "string"
-            }
-          ]
-        },
         "method": "POST",
         "header": [
-          {
-            "key": "User-Agent",
-            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0"
-          },
           {
             "key": "Accept",
             "value": "application/json"
           },
           {
             "key": "Accept-Language",
-            "value": "en-US,en;q=0.5"
-          },
-          {
-            "key": "Accept-Encoding",
-            "value": "gzip, deflate, br, zstd"
-          },
-          {
-            "key": "Content-Type",
-            "value": "application/json"
+            "value": "en-US,en;q=0.9"
           },
           {
             "key": "Authorization",
-            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9zaWQiOiJkYTg5ZGUxYi02NDU5LTQxNGMtYmRlMi1mZmYzNDU0ZDQzNDkiLCJ1bmlxdWVfbmFtZSI6IjM1MWVjYmI3LTA4NmQtNGUyOS05ZTE3LTNkYzQzMWI5NWUzZCIsIm5iZiI6MTc2NTM2MDQ2OCwiZXhwIjoxNzY1MzY3NjY4LCJpYXQiOjE3NjUzNjA0Njh9.Gd889eIQT_1SLDcIo5ecSEzYlz9yRrKnXI8DmFCWRDI"
-          },
-          {
-            "key": "languageCode",
-            "value": "en"
-          },
-          {
-            "key": "X-KL-kes-Ajax-Request",
-            "value": "Ajax_Request"
-          },
-          {
-            "key": "Origin",
-            "value": "https://khb.nafith.net"
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9zaWQiOiJkYTg5ZGUxYi02NDU5LTQxNGMtYmRlMi1mZmYzNDU0ZDQzNDkiLCJ1bmlxdWVfbmFtZSI6IjRmNTE0MDg1LWMyYzktNDc2MC04ZjY5LTVjNGRhNTlhOWIwOCIsIm5iZiI6MTc5NzMyMTU1NiwiZXhwIjoxNzk3MzI4NzU2LCJpYXQiOjE3OTczMjE1NTZ9.waDEw8Fz6GZoVqid6-JFJt5Wime4F3RLU4wS6aw3zEI"
           },
           {
             "key": "Connection",
             "value": "keep-alive"
           },
           {
-            "key": "Referer",
-            "value": "https://khb.nafith.net/app/cargo-permits"
+            "key": "Content-Type",
+            "value": "application/json"
           },
           {
-            "key": "Cookie",
-            "value": "Path=/; Path=/; .AspNetCore.Identity.Application=CfDJ8MT0zHFfN2tMkDkawpzUr_7PUOfyXzSZiJJ3yHp0hVGyxpHeF5jMG0XwEM7fflP6UO9VxEoVZ7b4_0Kd2h-ADBUPlnCQgQYJRQRurNenlEFgszfQp7V1IxAgFRMkYepc_1bFJpF6x6-ahfyYpTTPH8TZai_yg40N2eYmVXi2JMYZldudySTPZYuaucVsRUX7hlKZEwCEC_cq-mn6I1EOvoB_dYhOyYedK1dUrwBbHiqenfWUq_ybIhPpF8hpoVInEe4EpQcnmBgL0SuzsHLkvGNez0a6JUlGRga3lljZQl_wY8OET0BrUs3U9It6gzP_KcNv2cEowCKxti8ijfy6sUyR9FL5zbuoE4mgKyb3S50ykorbFThnYQFEo0AZESJzLqkA5ONWSHh2OxwfyZ3NIr8j3ddu53GEokZCP6GGKLxQc5OPPg7zIwVlucv-MjdXpK_9E7hF8Q3hOHiE_G13_ahdkwCXL6SgUZfI44et13aXcGFEqWsrCL5wXKDKQO229ekPRz9o0msEsw_p_Aov0UIGy7hM2u_rrLXPse5jIgTDgjCikf925tonKEckQD5QG2nWXurVf3ciXVTFKPjeiYgkwekCMi3xKH6aRlR4CsC85y3UyqrWwd0DUyqsBAmnudfTMtyn4c-4y9UddyBDvczSPm4bPiRVVzUTWkNTMZwXE9_oMFTEJz4e7z-TDxkW4PIM13_cQesx77jYrs979Hl5b2ZKpVPj8X6Km9SdoxOv1F5ccfwUzGwdLWOlP7ThbcpG5Fo8-Zw-y1QCahJ677b_1sOhy6w6-aTWDLKnTNWjIselyDdVVhL8_3ZZNg-bNWBNbyeCFwBRPpGeSnONtBk-Wy1wFf5fcXwAtyC9pGx5FQIUK-AubdQkVyubqN6XbJk3vG3OmScH11zM2ek_WY6p_McUf4nDVeM7yziv0QjNURNOEm1Mfta2iQgmJB5rXYRVLsb_p9-H_OEwYAcK1Mk; ph_phc_epUtRaqKaZzyfbwmaCkrWVH1HjuHaSjvA4H32IJxF0G_posthog=%7B%22distinct_id%22%3A%2201987a41-c001-7882-8e18-a49f08bceacb%22%2C%22%24sesid%22%3A%5B1765361142609%2C%22019b0739-6a56-792a-9b64-57ada3b31931%22%2C1765352761942%5D%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22%24direct%22%2C%22u%22%3A%22https%3A%2F%2Fkhb.nafith.net%2Fapp%2Fusers%22%7D%7D"
+            "key": "Origin",
+            "value": "https://khb.nafith.net"
+          },
+          {
+            "key": "Referer",
+            "value": "https://khb.nafith.net/app/cargo-permits"
           },
           {
             "key": "Sec-Fetch-Dest",
@@ -2431,13 +2401,33 @@
             "value": "same-origin"
           },
           {
-            "key": "Priority",
-            "value": "u=0"
+            "key": "User-Agent",
+            "value": "Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+          },
+          {
+            "key": "languageCode",
+            "value": "ar"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Microsoft Edge\";v=\"159\", \"Not/A^)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "Cookie",
+            "value": "Path=/; Path=/; .AspNetCore.Identity.Application=CfDJ8EkpLJnCCx9Cmkf0FDq4U_ZtxEWNWmwOtR9MLuV8fnJ6hvHHCQXP4pTQ9qc49cRXz9o0AKl2eRyaftzejc0n1y-UBFRGp2v9WsroZo6PmwqXdxWkdzrrBaImTO4bn-qd5agpqgcCem8eQ116Z_YlgyZ6Yf6OIPhexztfMY4JxAJkGCSzLS_2pMhQ8H8lqN1lgT_yqdYuQwk9eRDhb2MOVho5fBKb3Q3cJzNTYXKZtUhwhdVPRTI6T-Zie6rO9vkXNtqJkl7iozEhzlhjqvhNI6bBiMJ-mN5Ndxp1BlfLGQ1eO19GGt2aS0EUa2-gpFJo-lxf4cAUiA08VTaTV3pX6a3mKhAZUTyfHtVFOeShWxDKmBz_b1jxvhQtCTm99YkfweGaz8MZ9OGkf9J4orLHP9hp0oJPomu0zQ3aJlCMa1LDRnl96gy7CCmo-GrKC82SVoqBVZT56ExLwPNbRT2mVlxknNgdITAlKu8-CtOW6E87RAKvQDYOaPSH9HMK0uAJyLN-b2fINGnXKm813zo2BaFKQkdLQq9hd64JOH2CDPse6UWPWvOS5phM7eC5bfFMopeDBJ7vlifZHIbRmq73hqKf_AUMeox5ubpCaBEJYL4z3ILiJvffRrwyQo4iTBTsI7yS4RMuSdkZt7fMj1nAEZrbUDGUrGvOcCJ1qFgo1Lo29tRhwgTqVyI12S9tJMBavT3itsDoq8irm5lRGFpvnLX4C66Y6LriWVnPB_9o2uQmrm69XklFKs4HyJYCnsUz6Vu-OaFfVfAFHtBN_YXlBvC2clbJg2kBxNph0FOVdqB1YMIoKgAhtZ2Eg3uRR25fKob3pNEd7jfLGs2ZvX5Pe1Hrb43j3pAg3avlrBwVgte7HTTFPhZkTu8Sry6fZMBJX80tU9aubMZe96l-sXuabzcHfccavIiqHB8UMJ3Pfuaxk6T48xa0VSRglonHB8CBS59RKXA-uXW-Zlnp7HNTY3k; ph_phc_epUtRaqKaZzyfbwmaCkrWVH1HjuHaSjvA4H32IJxF0G_posthog=%7B%22distinct_id%22%3A%2201a278b5-6ad9-782f-b9d6-3b7cb46fcb28%22%2C%22%24sesid%22%3A%5B1797321701586%2C%2201a278b5-6ad9-782f-b9d6-3b7a67637dec%22%2C1797321485017%5D%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22%24direct%22%2C%22u%22%3A%22https%3A%2F%2Fkhb.nafith.net%2Fapp%2Fcargo-permits%22%7D%7D; Path=/; .AspNetCore.Identity.Application=CfDJ8EkpLJnCCx9Cmkf0FDq4U_ZSQzqwF3T9Jox33VUG5zdjYtIB1_HMu7NMFywuAMTDpJ83G1VK86Q7nWDSZmffRyPKuz6BuYKlenSpGXA8nFgO5Y0sYAw_ByrTWwN6menwzqkm1_8JHE980sC4YftTU70-0d3SOoUZVRZLBi3KPyDZhS2l5kxlL_FNXSRzgC45Dh8Jotd2K3AJgkD0dWQJpk9Bx8O15idLX1-BJF_ImE1ECo6LhwVNyVKksQx95O_a2HmfAdvfOVSpnNDbAJq5jD1W6hqAwdzlSmtMiDc8VR06FfcMtlR0iQ2kULTBNQl_FjB-ygmpqj2FdSz0bWsFksy8IX_UR7XYupqnE2sRivkuqc6MAxbDnl3TwfM_bCfUNy6Wcxy2ju111tMRLTzRGSqCRG1dbJ7i06OrSTcSOGZ2NEsHKd1-dMWN71-g7EIvPTqwOOaiEWYBbsTNkDuDEywVjlvJO_QinEVHrb_TS-_D8xFwZtCiIknOerlc87bMkGyG1cSR28yvVX_gMrHUTiGK7sM3n99E4CG6A_sMPbfi_SHuV2iRdSjJ60CbX66hRRFy2ssJY9fefAmsd7tqdBHTqVH3cZ-E8X3psFprKu61yAFnH-NIHyN-OhTuDFsPuKmlESIOa-bTl0VbyLMKwED8VVabK4M-TS8pTYC7m4yPf6u7kmhpS8Ff31QM0iHQlbEWsWYsMCAzVywSPYQRUjCzkWXODQcsYn3v8oeT9nELfn1kA1uREy_01Xs3Mrrty9tjIZ1_37RHB_a0LQhNdBSI_9VTXuiJipohTVLRINZHV71GjCeUhAg7OYm0uFInQg1P1eI0qh06hIFdoxvXzJ-n4NoxqR4aalCj4fkdjQUjODwK7pVPeowxvJwFDxm-aOji40sTpf6p3sa2K_wdyoVU86Edp4ROVyT9wZYwlKhNW2AwT0A5PSAw0IzNsUmF4UauQ9pJUlb_928Cyj1pc7s"
           }
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\"pageIndex\":1,\"pageSize\":0,\"sort\":\"\",\"query\":\"\",\"filterData\":{}}",
+          "raw": "{\"pageIndex\":1,\"pageSize\":0,\"sort\":\"\",\"query\":\"\",\"filterData\":{\"bayanNo\":\"5381\"}}",
           "options": {
             "raw": {
               "language": "json"
@@ -2445,11 +2435,16 @@
           }
         },
         "url": {
-          "raw": "{{baseURL}}Permits/ExportPermitToExcel",
+          "raw": "https://khb.nafith.net/webGateway/Permits/ExportPermitToExcel",
+          "protocol": "https",
           "host": [
-            "{{baseURL}}Permits"
+            "khb",
+            "nafith",
+            "net"
           ],
           "path": [
+            "webGateway",
+            "Permits",
             "ExportPermitToExcel"
           ]
         }
