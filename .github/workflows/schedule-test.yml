@@ -1,0 +1,19 @@
+
+name: Schedule Test
+
+on:
+  push:
+    paths:
+      - '.github/workflows/schedule-test.yml'
+
+  workflow_dispatch:
+
+  schedule:
+    - cron: '17 * * * *'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Scheduler
+        run: echo "GitHub Scheduler is working"
